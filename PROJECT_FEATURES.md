@@ -6,3 +6,7 @@ This task involves creating a role-based user registration form component for th
 "Students and teachers can view class schedules and exam routines provided by the system to ensure proper academic planning."
 "**Status: Implemented**" 
 "" 
+"## T-6  Academic Result Management"
+"Teachers upload student results, and students can view grades and academic performance through their dashboard."
+"**Status: Implemented**" 
+"" 
