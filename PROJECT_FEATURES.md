@@ -6,3 +6,7 @@
 "the system supports staff-related operations."
 "**Status: Implemented**" 
 "" 
+"## T-4: Student Course Registration" 
+"Students can register for available courses online. The system records enrolled courses and displays them in the student dashboard." 
+"**Status: Implemented**" 
+"" 
