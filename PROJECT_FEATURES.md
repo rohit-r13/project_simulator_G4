@@ -2,3 +2,7 @@
 "The system manages official announcements."
 "**Status: Implemented**" 
 "" 
+"## T-11: Staff Management System" 
+"the system supports staff-related operations."
+"**Status: Implemented**" 
+"" 
